@@ -4,11 +4,11 @@ import MainRoutes from './routes/MainRoutes'
 
 const App = () => {
   return (
-    <div className='flex w-full h-screen'>
-      <Navbar/>
-      <div className='flex-1'>
-        <MainRoutes/>
-      </div>
+    <div className="flex h-screen"> {/* full screen split */}
+      <Navbar />
+      <main className="flex-1 overflow-y-auto bg-gray-50"> {/* right side scrolls */}
+        <MainRoutes />
+      </main>
     </div>
   )
 }

@@ -1,6 +1,6 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import { ChevronDown } from "lucide-react"
+// import { ChevronDown } from "lucide-react"
 
 const Navbar = () => {
   return (
@@ -15,12 +15,12 @@ const Navbar = () => {
         <h1 className='font-semibold text-zinc-500 text-sm'>General</h1>
         <div className='flex flex-col gap-6 p-1 transition-all duration-75'>
           <NavLink 
-            to="/"
+            to="/create"
             className={({ isActive }) => 
               `rounded-md p-2 hover:bg-sky-400 text-zinc-50 ${isActive && "bg-sky-500 font-bold"}`
             }
           >
-            Dashboard
+                  Create
           </NavLink>
 
           <NavLink 
@@ -42,12 +42,12 @@ const Navbar = () => {
           </NavLink>
 
           <NavLink 
-            to="/exports"
+            to="/"
             className={({ isActive }) => 
               `rounded-md p-2 hover:bg-sky-500 text-zinc-50 ${isActive && "bg-sky-500 font-bold"}`
             }
           >
-            Exports
+            Dashboard
           </NavLink>
 
           <NavLink 
@@ -56,7 +56,7 @@ const Navbar = () => {
               `rounded-md p-2 hover:bg-sky-500 flex gap-2 text-zinc-50 ${isActive && "bg-sky-500 font-bold"}`
             }
           >
-            Settings <ChevronDown />
+            Settings
           </NavLink>
 
           <NavLink 
